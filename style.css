@@ -1,0 +1,44 @@
+body {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100vh;
+    background-color: #87CEEB; /* Céu azul */
+}
+
+#score {
+    font-size: 24px;
+    margin: 20px;
+}
+
+#gameArea {
+    position: relative;
+    width: 350px; /* Aumentando a largura */
+    height: 800px; /* Aumentando a altura */
+    border: 2px solid #000;
+    overflow: hidden;
+    background-image: url(rod.gif); /* Estrada */
+}
+
+#car {
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    width: 80px; /* Ajuste o tamanho conforme a imagem */
+    height: 160px; /* Ajuste o tamanho conforme a imagem */
+    background-image: url('car1.png'); /* Caminho da imagem do carro */
+    background-size: cover;
+    transform: translateX(50%);
+}
+
+#obstacle {
+    position: absolute;
+    top: -50px;
+    left: 50%;
+    width: 80px; /* Ajuste o tamanho conforme a imagem */
+    height: 160px; /* Ajuste o tamanho conforme a imagem */
+    background-image: url('car2.png'); /* Caminho da imagem do obstáculo */
+    background-size: cover;
+    transform: translateX(-50%);
+}
